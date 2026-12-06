@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: plant-disease-classifier
+    runtime: docker
+    plan: 1c-2g
+    dockerfilePath: ./app/Dockerfile
+    dockerContext: ./app
+    healthCheckPath: /_stcore/health

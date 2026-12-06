@@ -1,0 +1,1 @@
+trained plant disease prediction model link: https://huggingface.co/mridulverma/plant_disease_prediction_model
